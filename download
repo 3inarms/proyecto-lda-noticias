@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data (archivos pesados, subir solo muestras)
+data/raw/*.csv
+data/processed/*.csv
+
+# Modelos entrenados (pueden ser pesados)
+models/lda_model/*.model
+models/lda_model/*.model.expElogbeta.npy
+models/lda_model/*.model.id2word
+models/lda_model/*.model.state
+models/lda_model/*.mm
+models/lda_model/*.mm.index
+models/lda_model/*.pkl
+
+# OS
+.DS_Store
+Thumbs.db
